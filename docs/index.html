@@ -11,16 +11,16 @@
     /* 소개 화면 전용. 공용 스타일을 쓰는 정책 문서에는 영향을 주지 않는다. */
     :root {
       color-scheme: light dark;
-      --paper: #fff;
-      --ink: #132c45;
-      --text: #2b4257;
-      --sub: #496279;
-      --accent: #07599b;
-      --teal: #006c64;
-      --soft: #eff6fb;
-      --shade: #dfeef8;
-      --line: #cbdbe6;
-      --mark: #e9f6f3;
+      --paper: #fbfbfa;
+      --ink: #10131a;
+      --text: #404956;
+      --sub: #596470;
+      --accent: #1c49ef;
+      --teal: #234298;
+      --soft: #f0f3fc;
+      --shade: #dfe7fb;
+      --line: #d9dde1;
+      --mark: #eaf0ff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -84,6 +84,8 @@
     .block + .block { border-top: 1px solid var(--line); }
     .block > * { min-width: 0; }
     .label { margin-bottom: .45rem; }
+    .intro .jump a:first-child { background: var(--ink); color: var(--paper); border-radius: 32px; padding: 0 1.2rem; text-decoration: none; }
+    .intro .jump a:first-child:hover { background: var(--accent); }
     .body > p + p, .body > h3 + p { margin-top: .6rem; }
     .body > h3 { margin-top: 1.7rem; }
     .steps { margin-top: 1.15rem; list-style: none; }
@@ -162,7 +164,8 @@
           <h1>트렌드와 지역자산을 잇는<br>순환형 지역홍보 시스템</h1>
           <p class="lead">AI-이음은 광주·전남·전북·제주를 알리는 <strong>숏폼 영상의 기획을 돕습니다.</strong> 온라인에서 관심을 끄는 주제와 지역 자료를 연결하고, 사람이 세 단계에서 승인합니다.</p>
           <p class="history">국립광주과학관이 주관한 「2026 마이AI랩 AI-이음 프로젝트」의 수행 과제로 2026년 9월에 선정됐습니다. 선정 당시에는 개발 중이었으며 게시한 영상은 없었습니다.</p>
-          <nav class="jump" aria-label="본문 목차">
+          <nav class="jump" aria-label="시연과 본문 목차">
+            <a href="https://zln02.github.io/verivid-portfolio/">Verivid 영상 2편과 실험 결과 <span aria-hidden="true">↗</span></a>
             <a href="#approval">기획과 승인 절차 <span aria-hidden="true">↓</span></a>
             <a href="#youtube">YouTube Data API 사용처 <span aria-hidden="true">↓</span></a>
           </nav>
